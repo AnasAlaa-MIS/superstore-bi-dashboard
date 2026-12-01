@@ -20,11 +20,10 @@ streamlit run app.py
 ```
 
 ## Screenshots
-![Dashboard](screenshots/dashboard.png)
-
+![Dashboard 1](screenshots/dashboard(1).png)
+![Dashboard 2](screenshots/dashboard(2).png)
 ## Live app
-<paste your Streamlit Cloud link here>
-
+https://superstore-bi-dashboard-qqewn3596gge4fvktsbwvi.streamlit.app/
 ## Business Recommendations
 1. Limit discounts above 30%: those orders lose money overall.
 2. Review or reprice loss-making sub-categories (e.g. Tables, Bookcases) shown in the profit chart.
